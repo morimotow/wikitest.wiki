@@ -1,1 +1,2 @@
-Welcome to the wikitest wiki!
+* [設計書-API-倉庫](設計書-API-倉庫)
+* [設計書-API-店舗](設計書-API-店舗)
