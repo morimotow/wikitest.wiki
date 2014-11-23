@@ -1,2 +1,1 @@
-* [設計書-API-倉庫](設計書-API-倉庫)
-* [設計書-API-店舗](設計書-API-店舗)
+* [TEST](doc/php/test_php_index)
