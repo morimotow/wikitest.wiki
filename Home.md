@@ -1,1 +1,1 @@
-* [TEST](doc/php/test_php_index)
+* [TEST](test_php_index)
